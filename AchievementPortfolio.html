@@ -1,0 +1,659 @@
+Here’s a standalone HTML version of the goals and achievements portfolio. Save it as goal-tracker.html and open it in a browser.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Achievement Portfolio</title>
+
+  <style>
+    :root {
+      --navy: #1e3a5f;
+      --blue: #397493;
+      --sky: #d8f2f8;
+      --light-blue: #b9eaff;
+      --white: #ffffff;
+      --text: #19344e;
+      --muted: #607489;
+      --dark: #292945;
+      --green: #43a581;
+      --yellow: #e6a93d;
+      --red: #d96b6b;
+      --shadow: 0 12px 30px rgba(30, 58, 95, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #d8f2f8, #84c6fe);
+    }
+
+    .hero {
+      min-height: 330px;
+      padding: 52px 8%;
+      color: white;
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(30, 58, 95, 0.94), rgba(30, 58, 95, 0.35)),
+        url("https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1800&q=80")
+        center / cover;
+    }
+
+    .hero-content {
+      max-width: 720px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: bold;
+      color: var(--light-blue);
+    }
+
+    h1 {
+      margin: 14px 0 10px;
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1;
+    }
+
+    .hero p {
+      font-size: 19px;
+      line-height: 1.6;
+      max-width: 620px;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: -42px auto 60px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .dark-card {
+      color: white;
+      background: var(--dark);
+    }
+
+    h2, h3 {
+      margin-top: 0;
+    }
+
+    h2 {
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      font-weight: bold;
+      margin: 14px 0 7px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid #d7e1e9;
+      border-radius: 10px;
+      padding: 12px;
+      color: var(--text);
+      font: inherit;
+      background: #fbfdff;
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    button {
+      border: 0;
+      border-radius: 10px;
+      padding: 13px 18px;
+      margin-top: 16px;
+      color: white;
+      background: var(--navy);
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .stat {
+      padding: 18px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 32px;
+      margin-bottom: 7px;
+      color: var(--light-blue);
+    }
+
+    .stat span {
+      color: #d9e9f3;
+      font-size: 13px;
+    }
+
+    .progress-item {
+      margin: 18px 0;
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 7px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .progress-bar {
+      height: 10px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #e9f0f4;
+    }
+
+    .progress-fill {
+      height: 100%;
+      border-radius: 20px;
+      background: linear-gradient(90deg, #397493, #84c6fe);
+      transition: width 0.3s ease;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .toolbar select {
+      max-width: 160px;
+    }
+
+    .record {
+      border: 1px solid #e4edf2;
+      border-left: 5px solid var(--blue);
+      border-radius: 13px;
+      padding: 17px;
+      margin: 14px 0;
+      background: #fff;
+    }
+
+    .record-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .record h3 {
+      margin: 0;
+    }
+
+    .badge {
+      border-radius: 20px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .achieved {
+      color: #176545;
+      background: #d9f3e8;
+    }
+
+    .progress-status {
+      color: #8b6410;
+      background: #fff0c7;
+    }
+
+    .planned {
+      color: #9b3b3b;
+      background: #fde0e0;
+    }
+
+    .record small {
+      color: var(--muted);
+    }
+
+    .record p {
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+
+    .empty {
+      color: var(--muted);
+      text-align: center;
+      padding: 22px 0;
+    }
+
+    .reflection {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .reflection-box {
+      padding: 20px;
+      border-radius: 14px;
+      background: #f7fbfd;
+    }
+
+    .reflection-box h3 {
+      color: var(--blue);
+    }
+
+    footer {
+      text-align: center;
+      color: white;
+      padding: 8px 0 38px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 800px) {
+      .grid,
+      .reflection {
+        grid-template-columns: 1fr;
+      }
+
+      .form-row,
+      .stats {
+        grid-template-columns: 1fr;
+      }
+
+      .toolbar {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .toolbar select {
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Your story · 2024–2026</div>
+      <h1>Achievement Portfolio</h1>
+      <p>
+        A place for the goals you set, the work you completed,
+        and the progress you made.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <div class="card">
+        <div class="eyebrow">The next chapter</div>
+        <h2>Record a milestone</h2>
+
+        <form id="milestoneForm">
+          <label for="title">Goal or achievement</label>
+          <input
+            id="title"
+            required
+            placeholder="e.g. Led a successful project launch"
+          />
+
+          <div class="form-row">
+            <div>
+              <label for="year">Year</label>
+              <select id="year">
+                <option>2026</option>
+                <option>2025</option>
+                <option>2024</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="category">Area</label>
+              <select id="category">
+                <option>Career</option>
+                <option>Learning</option>
+                <option>Leadership</option>
+                <option>Health</option>
+                <option>Personal</option>
+                <option>Creative</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="status">Status</label>
+          <select id="status">
+            <option value="Achieved">Achieved</option>
+            <option value="In progress">In progress</option>
+            <option value="Planned">Planned</option>
+          </select>
+
+          <label for="impact">Impact and what you learned</label>
+          <textarea
+            id="impact"
+            placeholder="Describe the result, your contribution, or the lesson you want to remember..."
+          ></textarea>
+
+          <button type="submit">Save milestone</button>
+        </form>
+      </div>
+
+      <div class="card dark-card">
+        <div class="eyebrow">At a glance</div>
+        <h2>Progress by area</h2>
+
+        <div class="stats">
+          <div class="stat">
+            <strong id="totalCount">0</strong>
+            <span>Recorded goals</span>
+          </div>
+
+          <div class="stat">
+            <strong id="achievedCount">0</strong>
+            <span>Achievements</span>
+          </div>
+
+          <div class="stat">
+            <strong id="completionRate">0%</strong>
+            <span>Completion rate</span>
+          </div>
+        </div>
+
+        <div id="progressList"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <div>
+          <div class="eyebrow">The journey</div>
+          <h2>Goals & achievements</h2>
+        </div>
+
+        <select id="yearFilter">
+          <option value="All">All years</option>
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+        </select>
+      </div>
+
+      <div id="recordsList"></div>
+    </section>
+
+    <section class="card dark-card">
+      <div class="eyebrow">Self-review</div>
+      <h2>Your reflection</h2>
+
+      <div class="reflection">
+        <div class="reflection-box">
+          <h3>Emerging strengths</h3>
+          <textarea
+            id="strengths"
+            placeholder="What are you becoming better at?"
+          ></textarea>
+        </div>
+
+        <div class="reflection-box">
+          <h3>Room to grow</h3>
+          <textarea
+            id="weaknesses"
+            placeholder="What would you like to improve next?"
+          ></textarea>
+        </div>
+      </div>
+
+      <button id="saveReflection">Save reflection</button>
+    </section>
+  </main>
+
+  <footer>
+    Every milestone is a step closer to the summit.
+  </footer>
+
+  <script>
+    const STORAGE_KEY = "achievementPortfolio";
+    const REFLECTION_KEY = "achievementReflection";
+
+    let records = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+
+    const form = document.getElementById("milestoneForm");
+    const recordsList = document.getElementById("recordsList");
+    const yearFilter = document.getElementById("yearFilter");
+    const progressList = document.getElementById("progressList");
+
+    function saveRecords() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(records));
+    }
+
+    function statusClass(status) {
+      if (status === "Achieved") return "achieved";
+      if (status === "In progress") return "progress-status";
+      return "planned";
+    }
+
+    function renderRecords() {
+      const selectedYear = yearFilter.value;
+
+      const filteredRecords = records.filter(record => {
+        return selectedYear === "All" || record.year === selectedYear;
+      });
+
+      if (filteredRecords.length === 0) {
+        recordsList.innerHTML = `
+          <div class="empty">
+            Nothing recorded for this view yet.
+            Add a milestone above to begin your story.
+          </div>
+        `;
+        return;
+      }
+
+      recordsList.innerHTML = filteredRecords
+        .sort((a, b) => b.year - a.year)
+        .map(record => `
+          <article class="record">
+            <div class="record-top">
+              <div>
+                <h3>${escapeHtml(record.title)}</h3>
+                <small>${record.year} · ${escapeHtml(record.category)}</small>
+              </div>
+
+              <span class="badge ${statusClass(record.status)}">
+                ${record.status}
+              </span>
+            </div>
+
+            ${
+              record.impact
+                ? `<p>${escapeHtml(record.impact)}</p>`
+                : ""
+            }
+          </article>
+        `)
+        .join("");
+    }
+
+    function renderStats() {
+      const total = records.length;
+      const achieved = records.filter(
+        record => record.status === "Achieved"
+      ).length;
+
+      const rate = total === 0
+        ? 0
+        : Math.round((achieved / total) * 100);
+
+      document.getElementById("totalCount").textContent = total;
+      document.getElementById("achievedCount").textContent = achieved;
+      document.getElementById("completionRate").textContent = `${rate}%`;
+
+      const categories = {};
+
+      records.forEach(record => {
+        if (!categories[record.category]) {
+          categories[record.category] = {
+            total: 0,
+            achieved: 0
+          };
+        }
+
+        categories[record.category].total++;
+
+        if (record.status === "Achieved") {
+          categories[record.category].achieved++;
+        }
+      });
+
+      const categoryEntries = Object.entries(categories);
+
+      if (categoryEntries.length === 0) {
+        progressList.innerHTML = `
+          <div class="empty" style="color:#d9e9f3">
+            Progress will appear here as you add milestones.
+          </div>
+        `;
+        return;
+      }
+
+      progressList.innerHTML = categoryEntries.map(([category, data]) => {
+        const percent = Math.round(
+          (data.achieved / data.total) * 100
+        );
+
+        return `
+          <div class="progress-item">
+            <div class="progress-header">
+              <span>${escapeHtml(category)}</span>
+              <span>${percent}%</span>
+            </div>
+
+            <div class="progress-bar">
+              <div
+                class="progress-fill"
+                style="width:${percent}%"
+              ></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function render() {
+      renderRecords();
+      renderStats();
+    }
+
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+
+      const record = {
+        id: Date.now(),
+        title: document.getElementById("title").value.trim(),
+        year: document.getElementById("year").value,
+        category: document.getElementById("category").value,
+        status: document.getElementById("status").value,
+        impact: document.getElementById("impact").value.trim()
+      };
+
+      records.push(record);
+      saveRecords();
+      form.reset();
+      render();
+    });
+
+    yearFilter.addEventListener("change", renderRecords);
+
+    document.getElementById("saveReflection").addEventListener("click", () => {
+      const reflection = {
+        strengths: document.getElementById("strengths").value,
+        weaknesses: document.getElementById("weaknesses").value
+      };
+
+      localStorage.setItem(
+        REFLECTION_KEY,
+        JSON.stringify(reflection)
+      );
+
+      alert("Reflection saved.");
+    });
+
+    function loadReflection() {
+      const reflection = JSON.parse(
+        localStorage.getItem(REFLECTION_KEY)
+      );
+
+      if (!reflection) return;
+
+      document.getElementById("strengths").value =
+        reflection.strengths || "";
+
+      document.getElementById("weaknesses").value =
+        reflection.weaknesses || "";
+    }
+
+    function escapeHtml(value) {
+      return value
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    loadReflection();
+    render();
+  </script>
+</body>
+</html>
