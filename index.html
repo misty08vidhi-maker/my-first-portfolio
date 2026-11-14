@@ -4,29 +4,173 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Portfolio</title>
-  <style>
-    body {
-      background: #e8ddff;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 60px 20px;
-    }
-    h1 { color: #6039a5; }
-    button {
-      padding: 12px 20px;
-      background: #6039a5;
-      color: white;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css"
 </head>
 <body>
-  <h1>My Portfolio ✨</h1>
-  <p>Welcome to my first website!</p>
-  <button onclick="alert('My website is working!')">
-    Click Me
-  </button>
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo">⚖</div>
+      <div class="brand-text">
+        <h2>NEERAJ GIHAR & Associates</h2>
+        <p>Advocate</p>
+        <p>Lucknow High Court</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+     <a href="#home">Home</a>
+     <a href="#Achievements" onclick="openPopup('achievementsPopup'); return false">Achievements</a>
+     <a href="#practice" onclick="openPopup('practicePopup'); return false" >Practice Areas</a>
+     <a href="#cases" onclick="openPopup('casesPopup'); return false">Cases</a>
+     <a href="#testimonials" onclick="openPopup('testimonialsPopup'); return false">Testimonials</a>
+     <a href="#contact" onclick="openPopup('contactPopup'); return false">Contact</a>
+    </nav>
+     <a href="contact" class="nav-button">📞 Schedule a call</a>
+  </header>
+  <!-- ACHIEVEMENTS -->
+  <div id="achievementsPopup" class="popup">
+      <div class="popup-content">
+          <span class="close" onclick="closePopup()">&times;</span>
+          <h2>Professional Achievements</h2>
+          <ul>
+              <li>25+ Years of Legal Experience</li>
+              <li>Practicing before Lucknow High Court</li>
+              <li>Election Officer</li>
+              <li>Expertise in Civil and Criminal Litigation</li>
+          </ul>
+      </div>
+  </div>
+
+  <!-- PRACTICE AREAS -->
+  <div id="practicePopup" class="popup">
+      <div class="popup-content">
+          <span class="close" onclick="closePopup()">&times;</span>
+          <h2>Practice Areas</h2>
+          <ul>
+              <li>Criminal Law & Trial Advocacy</li>
+              <li>Civil Disputes</li>
+              <li>Cyber Crime and Online Banking Fraud</li>
+              <li>Family Law & Matrimonial Disputes</li>
+              <li>Divorce & Marriage Related Matters</li>
+              <li>Consumer Protection Act Matters</li>
+              <li>Motor Vehicle Act & Accident Claims</li>
+              <li>Revenue Law & Land Matters</li>
+              <li>Property Disputes</li>
+          </ul>
+      </div>
+  </div>
+
+  <!-- CASES -->
+  <div id="casesPopup" class="popup">
+      <div class="popup-content">
+          <span class="close" onclick="closePopup()">&times;</span>
+          <h2>Legal Cases</h2>
+          <ul>
+              <li>Civil Litigation</li>
+              <li>Criminal Litigation</li>
+              <li>Property Disputes</li>
+              <li>Family & Matrimonial Cases</li>
+              <li>Revenue Matters</li>
+          </ul>
+      </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div id="testimonialsPopup" class="popup">
+      <div class="popup-content">
+          <span class="close" onclick="closePopup()">&times;</span>
+          <h2>Testimonials</h2>
+          <p>Client feedback and professional appreciation.</p>
+      </div>  
+  </div>
+
+  <!-- CONTACT -->
+  <div id="contactPopup" class="popup">
+      <div class="popup-content">
+          <span class="close" onclick="closePopup()">&times;</span>
+          <h2>Contact Advocate</h2>
+          <p>Phone: 9335216502</p>
+          <p>Email: advneerajgihar@gmail.com</p>
+          <p>Location: Lucknow, Uttar Pradesh</p>
+      </div>
+  </div>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>NEERAJ GIHAR</h1>
+      <h2 >ADVOCATE</h2>
+      <h3>Comitted to Lucknow High Court</h3>
+      <div class="hero-img">
+        <img src="WhatsApp Image 2026-11-08 at 15.09.25.jpeg" alt="Neeraj Gihar">  
+      </div>
+    </div>  
+  </section>
+  <section class="professionalgrid">
+    <div class="professionalgridcard">
+        <h3>ABOUT ME</h3>
+        <ul>
+          <li>- Advocate with 25+ years of professional experience</li>
+          <li>- Practicing before the Lucknow High Court</li>
+          <li>- Expert in Criminal & Civil Litigation</li>
+          <li>- In-depth knowledge of Jurisprudence</li>
+          <li>- Trusted advisor in complex legal matters</li>
+          <li>- Expertise in Family Law, Divorce, and Marriage Related Matters</li>
+          <li>- Handled cases under Consumer Protection Act & Motor Vehicle Act including Accident Claims</li>
+          <li>- Extensive experience in Revenue Matters</li>
+          <li>- Specialized in Civil Disputes including Property, Land, House, Shop & Real Estate</li>
+          <li>- Proven track record of successful outcomes</li>
+        </ul> 
+    </div>
+    <div class="professionalgridcard">
+      <h3>Professional Contributions</h3>
+      <ul>
+        <li>- Provides legal consultation and strategic guidance in complex legal matters.</li>
+        <li>- Advocates for women's legal rights and protection against injustice.</li>
+        <li>- Supports individuals seeking legal aid and access to justice.</li>
+        <li>- Assists clients in consumer rights disputes and legal remedies.</li>
+        <li>- Represents clients in criminal and civil litigation.</li>
+        <li>- Advises on property, land, and revenue-related disputes.</li>
+        <li>- Offers guidance on matrimonial and family law matters.</li>
+        <li>- Promotes awareness of legal rights and responsibilities.</li>
+      </ul>
+    </div>
+    <div class="professionalgridcard">
+      <h3>Achievements and Expertise</h3>
+      <ul>
+        <li>- Extensive professional experience in legal practice.</li>
+        <li>- Specialized knowledge of Consumer Protection Law.</li>
+        <li>- Expertise in legal research and jurisprudence.</li>
+        <li>- Dedicated to women's empowerment through legal advocacy.</li>
+        <li>- Experience in client counseling and dispute resolution.</li>
+        <li>- Committed to ethical legal practice and professional integrity.</li>
+        <li>- Dedicated to promoting justice and legal awareness.</li>
+      </ul>
+    </div>
+  <div class="About">
+    
+  </div>
+  
+  <header class="navdescrbar">
+    <nav class="nav-descr">
+     <a href="#25+ Years of Experience">🎓25+ Years of Experience</a>
+     <a href="#Criminal and Civil Practice">⚖Criminal and Civil Practice</a>
+     <a href="#Trusted Legal Partners">🤝Trusted Legal Partners</a>
+     <a href="#Result Orinted">✅Result Oriented</a>
+     <a href="#Collaborative Team of Juniors">🧑‍🤝‍🧑Collaborative Team of Juniors</a>
+     <a href="#99% Success Rate">🏆99% Success Rate</a>
+    </nav>
+  </header>
+  <section class="halloffame">
+    <h2>Hall of Fame</h2>
+    <div>
+      <img src="WhatsApp Image 2026-11-10 at 00.01.24.jpeg">
+    </div>
+    <div>
+      <img src="WhatsApp Image 2026-11-10 at 00.01.25.jpeg">
+    </div>
+    <div>
+      <img src="WhatsApp Image 2026-11-10 at 00.01.27.jpeg">
+    </div>
+  </section>
+
+  <script src="java.jsx"></script>
 </body>
 </html>
