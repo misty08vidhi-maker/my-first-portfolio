@@ -1,18 +1,200 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+
+    <title>NEERAJ GIHAR & Associates | Advocate</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* LEGAL PHILOSOPHY SECTION */
+
+        .legal-philosophy {
+            background: #101820;
+            color: #f5f1e8;
+            padding: 80px 7%;
+            font-family: Georgia, serif;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto 55px;
+        }
+
+        .section-heading span,
+        .legal-closing span {
+            color: #c9a96e;
+            letter-spacing: 4px;
+            font-size: 13px;
+        }
+
+        .section-heading h2 {
+            font-size: 42px;
+            color: #d8bd86;
+            margin: 22px 0 5px;
+        }
+
+        .section-heading h3 {
+            font-size: 27px;
+            letter-spacing: 3px;
+            margin: 10px 0;
+        }
+
+        .section-heading p {
+            color: #d0d0d0;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .promise-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .promise-card {
+            padding: 30px 24px;
+            background: #19232d;
+            border: 1px solid #8d754d;
+            border-radius: 8px;
+            transition: 0.3s ease;
+        }
+
+        .promise-card:hover {
+            transform: translateY(-7px);
+            border-color: #e1c58e;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .promise-icon {
+            font-size: 32px;
+            color: #d8bd86;
+        }
+
+        .promise-card h3 {
+            color: #d8bd86;
+            margin-top: 18px;
+            font-size: 21px;
+        }
+
+        .promise-card p {
+            color: #d0d0d0;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .legal-quotes {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            max-width: 1100px;
+            margin: 70px auto;
+        }
+
+        .quote-card {
+            padding: 30px;
+            background: #f5f1e8;
+            color: #18212a;
+            border-left: 4px solid #b3945b;
+            border-radius: 5px;
+            transition: 0.3s ease;
+        }
+
+        .quote-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .quote-card h3 {
+            color: #92713c;
+            font-size: 21px;
+            line-height: 1.5;
+        }
+
+        .quote-card p {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .legal-closing {
+            max-width: 950px;
+            margin: auto;
+            padding: 55px 30px;
+            text-align: center;
+            border-top: 1px solid #8d754d;
+            border-bottom: 1px solid #8d754d;
+        }
+
+        .legal-closing h2 {
+            color: #d8bd86;
+            font-size: 30px;
+            line-height: 1.5;
+        }
+
+        .legal-closing p {
+            color: #e0e0e0;
+            font-size: 16px;
+            line-height: 1.9;
+            margin: 25px auto;
+        }
+
+        .legal-closing h3 {
+            color: #d8bd86;
+            font-size: 21px;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+
+            .legal-philosophy {
+                padding: 55px 5%;
+            }
+
+            .section-heading h2 {
+                font-size: 30px;
+            }
+
+            .section-heading h3 {
+                font-size: 20px;
+            }
+
+            .promise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .legal-quotes {
+                grid-template-columns: 1fr;
+                margin: 45px auto;
+            }
+
+            .legal-closing h2 {
+                font-size: 23px;
+            }
+
+            .legal-closing h3 {
+                font-size: 18px;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
 
+    <!-- NAVIGATION BAR -->
+
     <header class="navbar">
+
         <div class="brand">
             <div class="logo">⚖</div>
+
             <div class="brand-text">
                 <h2>NEERAJ GIHAR & Associates</h2>
                 <p>Advocate</p>
@@ -22,7 +204,7 @@
 
         <nav class="nav-links">
             <a href="#home">Home</a>
-            <a href="#Achievements" onclick="openPopup('achievementsPopup'); return false;">Achievements</a>
+            <a href="#achievements" onclick="openPopup('achievementsPopup'); return false;">Achievements</a>
             <a href="#practice" onclick="openPopup('practicePopup'); return false;">Practice Areas</a>
             <a href="#cases" onclick="openPopup('casesPopup'); return false;">Cases</a>
             <a href="#testimonials" onclick="openPopup('testimonialsPopup'); return false;">Testimonials</a>
@@ -30,13 +212,18 @@
         </nav>
 
         <a href="#contact" class="nav-button">📞 Schedule a call</a>
+
     </header>
 
-    <!-- ACHIEVEMENTS -->
+
+    <!-- ACHIEVEMENTS POPUP -->
+
     <div id="achievementsPopup" class="popup">
         <div class="popup-content">
             <span class="close" onclick="closePopup()">&times;</span>
+
             <h2>Professional Achievements</h2>
+
             <ul>
                 <li>25+ Years of Legal Experience</li>
                 <li>Practicing before Lucknow High Court</li>
@@ -46,11 +233,15 @@
         </div>
     </div>
 
-    <!-- PRACTICE AREAS -->
+
+    <!-- PRACTICE AREAS POPUP -->
+
     <div id="practicePopup" class="popup">
         <div class="popup-content">
             <span class="close" onclick="closePopup()">&times;</span>
+
             <h2>Practice Areas</h2>
+
             <ul>
                 <li>Criminal Law & Trial Advocacy</li>
                 <li>Civil Disputes</li>
@@ -65,11 +256,15 @@
         </div>
     </div>
 
-    <!-- CASES -->
+
+    <!-- CASES POPUP -->
+
     <div id="casesPopup" class="popup">
         <div class="popup-content">
             <span class="close" onclick="closePopup()">&times;</span>
+
             <h2>Legal Cases</h2>
+
             <ul>
                 <li>Civil Litigation</li>
                 <li>Criminal Litigation</li>
@@ -80,19 +275,25 @@
         </div>
     </div>
 
-    <!-- TESTIMONIALS -->
+
+    <!-- TESTIMONIALS POPUP -->
+
     <div id="testimonialsPopup" class="popup">
         <div class="popup-content">
             <span class="close" onclick="closePopup()">&times;</span>
+
             <h2>Testimonials</h2>
             <p>Client feedback and professional appreciation.</p>
         </div>
     </div>
 
-    <!-- CONTACT -->
+
+    <!-- CONTACT POPUP -->
+
     <div id="contactPopup" class="popup">
         <div class="popup-content">
             <span class="close" onclick="closePopup()">&times;</span>
+
             <h2>Contact Advocate</h2>
             <p>Phone: 9335216502</p>
             <p>Email: advneerajgihar@gmail.com</p>
@@ -100,22 +301,35 @@
         </div>
     </div>
 
+
+    <!-- HERO SECTION -->
+
     <section class="hero" id="home">
+
         <div class="hero-text">
+
             <h1>NEERAJ GIHAR</h1>
             <h2>ADVOCATE</h2>
             <h3>Comitted to Lucknow High Court</h3>
 
             <div class="hero-img">
-                <img src="WhatsApp Image 2026-11-08 at 15.09.25.jpeg" alt="Neeraj Gihar">
+                <img src="WhatsApp Image 2026-11-08 at 15.09.25.jpeg"
+                     alt="Neeraj Gihar">
             </div>
+
         </div>
+
     </section>
+
+
+    <!-- PROFESSIONAL PROFILE -->
 
     <section class="professionalgrid">
 
         <div class="professionalgridcard">
+
             <h3>ABOUT ME</h3>
+
             <ul>
                 <li>- Advocate with 25+ years of professional experience</li>
                 <li>- Practicing before the Lucknow High Court</li>
@@ -128,10 +342,14 @@
                 <li>- Specialized in Civil Disputes including Property, Land, House, Shop & Real Estate</li>
                 <li>- Proven track record of successful outcomes</li>
             </ul>
+
         </div>
 
+
         <div class="professionalgridcard">
+
             <h3>Professional Contributions</h3>
+
             <ul>
                 <li>- Provides legal consultation and strategic guidance in complex legal matters.</li>
                 <li>- Advocates for women's legal rights and protection against injustice.</li>
@@ -142,10 +360,14 @@
                 <li>- Offers guidance on matrimonial and family law matters.</li>
                 <li>- Promotes awareness of legal rights and responsibilities.</li>
             </ul>
+
         </div>
 
+
         <div class="professionalgridcard">
+
             <h3>Achievements and Expertise</h3>
+
             <ul>
                 <li>- Extensive professional experience in legal practice.</li>
                 <li>- Specialized knowledge of Consumer Protection Law.</li>
@@ -155,25 +377,191 @@
                 <li>- Committed to ethical legal practice and professional integrity.</li>
                 <li>- Dedicated to promoting justice and legal awareness.</li>
             </ul>
+
         </div>
 
-        <div class="About">
+
+        <div class="About"></div>
+
+    </section>
+
+
+    <!-- LEGAL PHILOSOPHY AND CLIENT PROMISES -->
+
+    <section class="legal-philosophy">
+
+        <div class="section-heading">
+
+            <span>NEERAJ GIHAR & ASSOCIATES</span>
+
+            <h2>JUSTICE WITH INTEGRITY.</h2>
+
+            <h3>ADVOCACY WITH PURPOSE.</h3>
+
+            <p>
+                Dedicated to protecting rights, upholding justice
+                and delivering responsible legal representation.
+            </p>
+
+        </div>
+
+
+        <!-- CLIENT PROMISES -->
+
+        <div class="promise-grid">
+
+            <div class="promise-card">
+                <span class="promise-icon">⚖</span>
+                <h3>Fair Legal Representation</h3>
+                <p>
+                    Every matter deserves an objective assessment
+                    and diligent representation.
+                </p>
+            </div>
+
+            <div class="promise-card">
+                <span class="promise-icon">◆</span>
+                <h3>Honesty & Transparency</h3>
+                <p>
+                    Clear communication about legal options,
+                    procedures, challenges and professional fees.
+                </p>
+            </div>
+
+            <div class="promise-card">
+                <span class="promise-icon">🤝</span>
+                <h3>Respect for Every Client</h3>
+                <p>
+                    Every client's concerns are treated with
+                    dignity, patience and confidentiality.
+                </p>
+            </div>
+
+            <div class="promise-card">
+                <span class="promise-icon">📜</span>
+                <h3>Thorough Legal Preparation</h3>
+                <p>
+                    Careful examination of facts, applicable laws
+                    and relevant legal documents.
+                </p>
+            </div>
+
+            <div class="promise-card">
+                <span class="promise-icon">🏛</span>
+                <h3>Commitment to Justice</h3>
+                <p>
+                    Dedicated to protecting lawful rights and
+                    upholding the principles of justice.
+                </p>
+            </div>
+
+            <div class="promise-card">
+                <span class="promise-icon">✦</span>
+                <h3>Experience & Dedication</h3>
+                <p>
+                    Legal guidance shaped by professional
+                    experience, preparation and responsibility.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- QUOTED PROMISES -->
+
+        <div class="legal-quotes">
+
+            <div class="quote-card">
+                <h3>"Every Client Deserves to Be Heard."</h3>
+                <p>
+                    We are committed to listening carefully,
+                    understanding your concerns and providing
+                    appropriate legal guidance.
+                </p>
+            </div>
+
+            <div class="quote-card">
+                <h3>"Fairness in Approach. Integrity in Action."</h3>
+                <p>
+                    We believe in honest advice, transparent
+                    communication and dedicated representation.
+                </p>
+            </div>
+
+            <div class="quote-card">
+                <h3>"Your Rights Matter. Your Voice Matters."</h3>
+                <p>
+                    Every individual deserves to understand their
+                    legal rights and have access to responsible
+                    legal representation.
+                </p>
+            </div>
+
+            <div class="quote-card">
+                <h3>"Justice Requires Patience, Preparation and Perseverance."</h3>
+                <p>
+                    Every legal matter deserves careful preparation,
+                    professional diligence and respect for the law.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- CLOSING STATEMENT -->
+
+        <div class="legal-closing">
+
+            <span>OUR GUIDING PRINCIPLE</span>
+
+            <h2>JUSTICE IS NOT JUST A PROFESSION.</h2>
+            <h2>IT IS A RESPONSIBILITY.</h2>
+
+            <p>
+                At NEERAJ GIHAR & Associates, we believe that
+                every individual deserves to be heard, every
+                legal matter deserves sincere attention, and
+                every representation must be guided by integrity
+                and respect for the law.
+            </p>
+
+            <h3>
+                "Your Trust Inspires Our Commitment.
+                Justice Guides Our Work."
+            </h3>
+
         </div>
 
     </section>
 
+
+    <!-- PROFESSIONAL HIGHLIGHTS -->
+
     <header class="navdescrbar">
+
         <nav class="nav-descr">
+
             <a href="#25+ Years of Experience">🎓25+ Years of Experience</a>
+
             <a href="#Criminal and Civil Practice">⚖Criminal and Civil Practice</a>
+
             <a href="#Trusted Legal Partners">🤝Trusted Legal Partners</a>
+
             <a href="#Result Orinted">✅Result Oriented</a>
+
             <a href="#Collaborative Team of Juniors">🧑‍🤝‍🧑Collaborative Team of Juniors</a>
+
             <a href="#99% Success Rate">🏆99% Success Rate</a>
+
         </nav>
+
     </header>
 
+
+    <!-- HALL OF FAME -->
+
     <section class="halloffame">
+
         <h2>Hall of Fame</h2>
 
         <div>
@@ -187,9 +575,13 @@
         <div>
             <img src="WhatsApp Image 2026-11-10 at 00.01.27.jpeg" alt="">
         </div>
+
     </section>
 
-    <script src="java.jsx"></script>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="java.js"></script>
 
 </body>
 </html>
