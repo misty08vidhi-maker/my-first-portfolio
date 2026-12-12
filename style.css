@@ -1,121 +1,242 @@
-body {
-      background-image: linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.75)),url("brass-court-scales-used-to-decorate-table-legal-advisor-office-aesthetic-reasons-symbol-justice-275944074.webp");
-      background-size: cover;
-      background-blend-mode: ;
-      background-position: center;
-      background-repeat: repeat;
-      background-color:rgb(7, 7, 7);
-      color: #c8c1af;
-      text-align: center;
 
-    }
-    *{margin: 0;
-     padding:0;
-     box-sizing:border-box;
-     color: #c8c1af}
-    .navbar{
-        width: 100%;
-        display:flex;
-        align-items:center;
-        justify-content:space-between;
-        padding:10px 5%;
-        background: 036125;
-        border-bottom:1px solid #a095b3;
-    }
-    .brand{
-        display: flex;
-        align-items:center;
-        gap:15px;
-    }
-    .logo{
-        font-size: 30px ;
-        padding: 0px;
-        letter-spacing:normal ;
-    }
-    .brand-text h2{
-        color: rgb(233, 231, 226);
-        text-align: center;
-        letter-spacing: :normal;
-        font-size:20px ;
-        transition:0.3s;
-        padding: 0cm
-    }
-    
-    .nav-button{
-        text-decoration: dashed;
-        color: #d49e20
-        border:1px solid #d49e20;
-        padding: 12px 20px;
-        border-radius:30px
-    }
-    h1 { text-align:center;
-        color:  #a2ae46;
-        font-family:Georgia, 'Times New Roman', Times, serif ;
-        padding: 0px 20px; }
-    h2{
-        text-align:center;
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        padding: 0px 20px;
-      }
-    h3{
-        text-align: center;
-        padding: 20px 20px;
-    }
-    .hero{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: space-between;
-        gap: 30px;
-        padding: 50px 50px;
-    }
-    .hero-text{
-        text-align: center;
-        padding: 50px 50px;
-    }
-    
-    .hero-img{
-        width: 100%;
-        margin: 20px auto;
-        display:flex;
-        justify-content: center;
-        align-items: center ;
-    }
-    
-    .hero-img img{
-        width: 340px;
-        height:450px;
-        object-fit: cover;
-        object-position: center;
-        border-radius: 15px;
-        border-style: groove ;
-        display: block;
-        margin: auto;
-    }
-    .professionalgrid {
-        display: grid;
-        grid-template-columns: repeat(3,1fr);
-        gap: 25px;
-        padding: 50px;
-        margin: 0px;
-    }
-    .professionalgridcard {
-        width: 100%;
-        background: #514d49;
-        border: 1px solid #c9c9c9;
-        border-radius: 12px;
-        padding: 30px;
-        color: rgb(45, 89, 89);
-    }
-    .professionalgridcard h2 {
-        color: aliceblue;
-        text-align: center;
-    }
-    .professionalgridcard li {
-        margin: 15px 0;
-        text-align: left;
-    }
-    .popup {
+/* ==============================
+   GLOBAL STYLING
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #c8c1af;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)),
+        url("brass-court-scales-used-to-decorate-table-legal-advisor-office-aesthetic-reasons-symbol-justice-275944074.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    background-color: rgb(7, 7, 7);
+    color: #c8c1af;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ==============================
+   NAVIGATION BAR
+================================ */
+
+.navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 5%;
+    background: #061f18;
+    border-bottom: 1px solid #a095b3;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 30px;
+    padding: 0;
+    letter-spacing: normal;
+}
+
+.brand-text h2 {
+    color: rgb(233, 231, 226);
+    text-align: center;
+    letter-spacing: normal;
+    font-size: 20px;
+    transition: 0.3s;
+    padding: 0;
+}
+
+.brand-text p {
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.nav-links a {
+    color: #e5dfd1;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #d49e20;
+}
+
+.nav-button {
+    text-decoration: none;
+    color: #d49e20;
+    border: 1px solid #d49e20;
+    padding: 12px 20px;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: #d49e20;
+    color: #111;
+}
+
+
+/* ==============================
+   HEADINGS
+================================ */
+
+h1 {
+    text-align: center;
+    color: #a2ae46;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 0 20px;
+}
+
+h2 {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0 20px;
+}
+
+h3 {
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 50px;
+}
+
+.hero-text {
+    text-align: center;
+    padding: 50px;
+}
+
+.hero-contact {
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.hero-contact p {
+    color: #d8bd86;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.hero-contact a {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-contact a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.hero-img {
+    width: 100%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-img img {
+    width: 340px;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    border-style: groove;
+    display: block;
+    margin: auto;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.hero-img img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+
+/* ==============================
+   PROFESSIONAL PROFILE GRID
+================================ */
+
+.professionalgrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 50px;
+    margin: 0;
+}
+
+.professionalgridcard {
+    width: 100%;
+    background: #514d49;
+    border: 1px solid #c9c9c9;
+    border-radius: 12px;
+    padding: 30px;
+    color: rgb(45, 89, 89);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.professionalgridcard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+}
+
+.professionalgridcard h3 {
+    color: #f1dfb9;
+    text-align: center;
+}
+
+.professionalgridcard li {
+    margin: 15px 0;
+    text-align: left;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   POPUP WINDOWS
+================================ */
+
+.popup {
     display: none;
     position: fixed;
     z-index: 2000;
@@ -126,6 +247,7 @@ body {
     background: rgba(0,0,0,0.8);
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
 .popup-content {
@@ -136,13 +258,34 @@ body {
     padding: 30px;
     width: 450px;
     max-width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
     position: relative;
     text-align: left;
+    animation: popupAppear 0.3s ease;
+}
+
+@keyframes popupAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
 
 .popup-content h2 {
     color: #d4af37;
     text-align: center;
+    margin-bottom: 20px;
+}
+
+.popup-content p {
+    line-height: 1.8;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
 }
 
 .popup-content li {
@@ -157,59 +300,338 @@ body {
     font-size: 30px;
     cursor: pointer;
     color: #d4af37;
+    transition: 0.2s;
 }
-.navdescrbar{
+
+.close:hover {
+    color: white;
+    transform: scale(1.15);
+}
+
+
+/* ==============================
+   LEGAL PHILOSOPHY SECTION
+================================ */
+
+.legal-philosophy {
+    background: #101820;
+    color: #f5f1e8;
+    padding: 80px 7%;
+    font-family: Georgia, serif;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 55px;
+}
+
+.section-heading span,
+.legal-closing span {
+    color: #c9a96e;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    color: #d8bd86;
+    margin: 22px 0 5px;
+}
+
+.section-heading h3 {
+    font-size: 27px;
+    letter-spacing: 3px;
+    margin: 10px 0;
+    color: #f5f1e8;
+}
+
+.section-heading p {
+    color: #d0d0d0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* CLIENT PROMISE CARDS */
+
+.promise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.promise-card {
+    padding: 30px 24px;
+    background: #19232d;
+    border: 1px solid #8d754d;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.promise-card:hover {
+    transform: translateY(-7px);
+    border-color: #e1c58e;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.promise-icon {
+    font-size: 32px;
+    color: #d8bd86;
+}
+
+.promise-card h3 {
+    color: #d8bd86;
+    margin-top: 18px;
+    font-size: 21px;
+}
+
+.promise-card p {
+    color: #d0d0d0;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+
+/* QUOTATION CARDS */
+
+.legal-quotes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: 70px auto;
+}
+
+.quote-card {
+    padding: 30px;
+    background: #f5f1e8;
+    color: #18212a;
+    border-left: 4px solid #b3945b;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.quote-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.quote-card h3 {
+    color: #92713c;
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+.quote-card p {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* CLOSING STATEMENT */
+
+.legal-closing {
+    max-width: 950px;
+    margin: auto;
+    padding: 55px 30px;
+    text-align: center;
+    border-top: 1px solid #8d754d;
+    border-bottom: 1px solid #8d754d;
+}
+
+.legal-closing h2 {
+    color: #d8bd86;
+    font-size: 30px;
+    line-height: 1.5;
+}
+
+.legal-closing p {
+    color: #e0e0e0;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 25px auto;
+}
+
+.legal-closing h3 {
+    color: #d8bd86;
+    font-size: 21px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   PROFESSIONAL HIGHLIGHTS BAR
+================================ */
+
+.navdescrbar {
     width: 100%;
-    box-sizing: content-box;
     background: #d49e20;
     padding: 15px 20px;
-
 }
-.nav-descr{
-    width: 100vw;
+
+.nav-descr {
+    width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap:20px;
+    flex-wrap: wrap;
+    gap: 20px;
     background: #d49e20;
     padding: 15px 20px;
-    width: 100%;
-    box-sizing: border-box;
 }
-.nav-descr a{
+
+.nav-descr a {
     width: fit-content;
     color: white;
     text-decoration: none;
     font-size: 16px;
     font-weight: bold;
+    transition: 0.3s ease;
 }
-.nav-descr a:hover{
+
+.nav-descr a:hover {
     color: black;
-    ;
-}
-.halloffame h2{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    
-
-    
 }
 
-.halloffame{
-    width: 340px;
-    height:450px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 15px;
-    border-style: groove ;
-    display: block;
+
+/* ==============================
+   HALL OF FAME
+================================ */
+
+.halloffame {
+    width: 100%;
+    padding: 50px 20px;
     margin: auto;
 }
 
-    button {
-      padding: 12px 20px;
-      background: #bbb7c2;
-      color: white;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
+.halloffame h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #d8bd86;
+    margin-bottom: 30px;
+}
+
+.halloffame-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.halloffame-gallery img {
+    width: 300px;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    border: 2px groove #d8bd86;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.halloffame-gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+
+/* ==============================
+   BUTTONS
+================================ */
+
+button {
+    padding: 12px 20px;
+    background: #bbb7c2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+    .navbar {
+        justify-content: center;
     }
+
+    .professionalgrid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px;
+    }
+
+    .promise-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 25px 15px;
+    }
+
+    .hero-text {
+        padding: 25px 10px;
+    }
+
+    .hero-img img {
+        max-width: 100%;
+        height: auto;
+        max-height: 450px;
+    }
+
+    .professionalgrid {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+    }
+
+    .legal-philosophy {
+        padding: 55px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .section-heading h3 {
+        font-size: 20px;
+    }
+
+    .promise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .legal-quotes {
+        grid-template-columns: 1fr;
+        margin: 45px auto;
+    }
+
+    .legal-closing h2 {
+        font-size: 23px;
+    }
+
+    .legal-closing h3 {
+        font-size: 18px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-descr {
+        flex-direction: column;
+    }
+
+    .halloffame-gallery img {
+        width: min(300px, 90%);
+        height: auto;
+        max-height: 380px;
+    }
+}
