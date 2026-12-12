@@ -23,19 +23,34 @@
         </div>
 
         <nav class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#achievements" onclick="openPopup('achievementsPopup'); return false;">Achievements</a>
-            <a href="#practice" onclick="openPopup('practicePopup'); return false;">Practice Areas</a>
-            <a href="#cases" onclick="openPopup('casesPopup'); return false;">Cases</a>
-            <a href="#testimonials" onclick="openPopup('testimonialsPopup'); return false;">Testimonials</a>
-            <a href="#contact" onclick="openPopup('contactPopup'); return false;">Contact</a>
+            <a href="#" onclick="openPopup('homePopup'); return false;">Home</a>
+            <a href="#" onclick="openPopup('achievementsPopup'); return false;">Achievements</a>
+            <a href="#" onclick="openPopup('practicePopup'); return false;">Practice Areas</a>
+            <a href="#" onclick="openPopup('casesPopup'); return false;">Cases</a>
+            <a href="#" onclick="openPopup('testimonialsPopup'); return false;">Testimonials</a>
+            <a href="#" onclick="openPopup('contactPopup'); return false;">Contact</a>
         </nav>
 
-        <a href="#contact" class="nav-button"
+        <a href="#" class="nav-button"
            onclick="openPopup('contactPopup'); return false;">
             📞 Schedule a call
         </a>
     </header>
+
+
+    <!-- HOME POPUP -->
+    <div id="homePopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+            <h2>Welcome to NEERAJ GIHAR & Associates</h2>
+            <p><strong>Advocate | Lucknow High Court</strong></p>
+            <p>25+ Years of Legal Experience</p>
+            <p>
+                Committed to responsible legal representation,
+                professional integrity and the pursuit of justice.
+            </p>
+        </div>
+    </div>
 
 
     <!-- ACHIEVEMENTS POPUP -->
