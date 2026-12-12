@@ -3,6 +3,10 @@ function openPopup(id) {
     const popup = document.getElementById(id);
 
     if (popup) {
+        document.querySelectorAll(".popup").forEach(function(item) {
+            item.style.display = "none";
+        });
+
         popup.style.display = "flex";
     }
 }
@@ -13,7 +17,7 @@ function closePopup() {
     });
 }
 
-// Close a popup when the user clicks on its dark background
+// Close popup when clicking outside its content
 document.querySelectorAll(".popup").forEach(function(popup) {
     popup.addEventListener("click", function(event) {
         if (event.target === popup) {
@@ -22,7 +26,7 @@ document.querySelectorAll(".popup").forEach(function(popup) {
     });
 });
 
-// Close a popup when the Escape key is pressed
+// Close popup using Escape key
 document.addEventListener("keydown", function(event) {
     if (event.key === "Escape") {
         closePopup();
