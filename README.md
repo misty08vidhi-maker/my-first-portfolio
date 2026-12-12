@@ -1,2 +1,3 @@
-# my-first-portfolio
-my first website built with html and css
+#Professional Static website
+
+Professional Static Website for my client Lawyer
